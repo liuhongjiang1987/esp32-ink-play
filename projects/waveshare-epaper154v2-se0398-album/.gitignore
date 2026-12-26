@@ -1,0 +1,17 @@
+# 本地构建（本工程习惯在 /tmp 编译）
+build/
+sdkconfig
+sdkconfig.old
+
+# 旧 Agent API 密钥（已不用）
+.env
+
+# 本机 Wi-Fi（见 wifi_local.h.example）
+main/wifi_local.h
+
+# 转换产物可本地再生成
+assets/converted/
+
+__pycache__/
+.venv/
+*.pyc

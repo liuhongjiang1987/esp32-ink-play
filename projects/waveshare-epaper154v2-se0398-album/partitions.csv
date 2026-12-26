@@ -1,0 +1,5 @@
+# 名称, 类型, 子类型, 偏移, 大小
+# 3MB app：容纳约 9×106KiB 嵌入图库 + 驱动
+nvs,      data, nvs,     0x9000,  0x6000,
+phy_init, data, phy,     0xf000,  0x1000,
+factory,  app,  factory, 0x10000, 0x300000,

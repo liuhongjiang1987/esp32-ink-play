@@ -1,0 +1,3 @@
+## 模块：组件依赖（ESP-IDF v6 起 cJSON 走组件管理器）
+dependencies:
+  espressif/cjson: "^1.7.18"

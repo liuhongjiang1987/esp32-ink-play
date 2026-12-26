@@ -1,0 +1,14 @@
+# 模块：按请求提供天气 JSON。板子访问 http://<主机>:8080/weather.json。
+services:
+  desk-epd-weather:
+    image: python:3.12-alpine
+    restart: unless-stopped
+    working_dir: /app
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./fetch_weather.py:/app/fetch_weather.py:ro
+      - ./serve_weather.py:/app/serve_weather.py:ro
+      - ./run.sh:/app/run.sh:ro
+      - ./www:/app/www
+    command: ["sh", "/app/run.sh"]

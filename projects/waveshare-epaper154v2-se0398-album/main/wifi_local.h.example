@@ -1,0 +1,10 @@
+/*
+ * 模块：本机 Wi-Fi 和相册同步地址。
+ * 复制为 wifi_local.h 后填写。wifi_local.h 不要提交到仓库。
+ */
+#pragma once
+
+#define PF_WIFI_SSID "YourSSID"
+#define PF_WIFI_PASSWORD "YourPassword"
+/* 已发布相册的 HTTP 根地址，目录里应有 manifest.json 和各专辑文件夹。 */
+#define PF_NAS_BASE_URL "http://192.168.1.10:8080/photoframe/published"

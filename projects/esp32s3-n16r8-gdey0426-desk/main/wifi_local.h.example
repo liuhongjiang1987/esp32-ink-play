@@ -1,0 +1,10 @@
+/*
+ * 模块：本机 Wi-Fi 和天气地址。
+ * 复制为 wifi_local.h 后填写。wifi_local.h 不要提交到仓库。
+ */
+#pragma once
+
+#define DESK_WIFI_SSID "YourSSID"
+#define DESK_WIFI_PASSWORD "YourPassword"
+/* 天气服务提供的 JSON 地址。先在电脑或 NAS 上运行 scripts/weather。 */
+#define DESK_WEATHER_URL "http://192.168.1.10:8088/weather.json"

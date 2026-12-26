@@ -1,0 +1,20 @@
+# 构建产物
+**/build/
+**/sdkconfig
+**/sdkconfig.old
+**/managed_components/
+
+# 本机配置
+**/wifi_local.h
+**/.env
+
+# 系统与缓存
+.DS_Store
+**/__pycache__/
+**/*.pyc
+**/.venv/
+
+# 相册转换产物
+**/assets/converted/
+**/assets/published/
+**/assets/original/

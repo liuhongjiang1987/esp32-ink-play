@@ -1,0 +1,46 @@
+# 壳只编译驱动、菜单和公共绘制。各应用的源文件在 apps/<应用>/。
+# 公开版只包含番茄钟和天气。
+idf_component_register(
+    SRCS
+        "app_main.c"
+        "epd.c"
+        "draw.c"
+        "encoder.c"
+        "menu.c"
+        "menu_faces.c"
+        "slide.c"
+        "power_sleep.c"
+        "ltx_rle.c"
+        "ltx_sched.c"
+        "../apps/pomodoro/pomodoro.c"
+        "../apps/pomodoro/cat_art.c"
+        "../apps/pomodoro/brush_art.c"
+        "../apps/weather/weather.c"
+        "../apps/weather/clock.c"
+        "../apps/weather/calligraphy.c"
+        "../assets/icons/weather_icons.c"
+        "../assets/fonts/oppo_regular_20.c"
+        "../assets/fonts/oppo_regular_22.c"
+        "../assets/fonts/oppo_regular_24.c"
+        "../assets/fonts/oppo_bold_22.c"
+        "../assets/fonts/oppo_light_108.c"
+        "../assets/fonts/oppo_light_144.c"
+        "../assets/fonts/fz_xiaobiaosong_56.c"
+        "../assets/fonts/fz_xiaobiaosong_28.c"
+    INCLUDE_DIRS
+        "."
+        "lvgl_compat"
+        "../apps/pomodoro"
+        "../apps/weather"
+    PRIV_REQUIRES
+        esp_driver_gpio
+        esp_driver_spi
+        esp_wifi
+        esp_netif
+        esp_event
+        nvs_flash
+        esp_partition
+        esp_http_client
+        mbedtls
+        esp_timer
+)

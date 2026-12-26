@@ -1,0 +1,10 @@
+# Flash 仅嵌状态保底帧（非照片）
+status_low_battery = 缺电（BAT < 3.40V）
+status_sd_error    = SD卡异常（挂载失败或无有效图库）
+
+# 推荐 TF 布局（与 NAS published 同结构）：
+#   /sdcard/photoframe/manifest.json
+#   /sdcard/photoframe/<album_id>/<frame_id>.bin
+# 见 tools/nas/MANIFEST.md 、tools/nas/SYNC.md
+#
+# 兼容：旧扁平 /photoframe/frames/ ；以及 /sdcard/epd/00.bin…（专辑 epd）
